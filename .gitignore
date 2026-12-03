@@ -3,6 +3,7 @@ __pycache__/
 .ipynb_checkpoints/
 .env
 *.pyc
+.idea/
 
 data/raw/*.csv
 data/processed/*.csv
